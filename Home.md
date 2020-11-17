@@ -1,1 +1,1 @@
-Welcome to the Kaggle-Python-Certification wiki!
+Welcome to the Kaggle Python Certification wiki
